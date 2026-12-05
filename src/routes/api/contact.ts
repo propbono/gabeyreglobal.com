@@ -83,9 +83,7 @@ export const Route = createFileRoute("/api/contact")({
             return new Response(
               JSON.stringify({
                 success: false,
-                error: parsed.error.issues
-                  .map((i) => i.message)
-                  .join(", "),
+                error: parsed.error.issues.map((i) => i.message).join(", "),
               }),
               {
                 status: 400,
@@ -141,8 +139,7 @@ export const Route = createFileRoute("/api/contact")({
           }
 
           // Server-side PostHog capture
-          const posthogKey = process.env
-            .VITE_PUBLIC_POSTHOG_KEY as string;
+          const posthogKey = process.env.VITE_PUBLIC_POSTHOG_KEY as string;
           if (posthogKey) {
             await captureServerEvent(posthogKey, "form_submitted", {
               form_name: "contact",
@@ -153,13 +150,10 @@ export const Route = createFileRoute("/api/contact")({
             });
           }
 
-          return new Response(
-            JSON.stringify({ success: true }),
-            {
-              status: 200,
-              headers: { "Content-Type": "application/json" },
-            },
-          );
+          return new Response(JSON.stringify({ success: true }), {
+            status: 200,
+            headers: { "Content-Type": "application/json" },
+          });
         } catch (error) {
           console.error("Contact form error:", error);
           return new Response(

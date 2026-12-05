@@ -80,11 +80,14 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body className="font-sans antialiased flex min-h-screen flex-col" suppressHydrationWarning>
+      <body
+        className="font-sans antialiased flex min-h-screen flex-col"
+        suppressHydrationWarning
+      >
         <ThemeProvider>
-        <Header />
-        <div className="flex-1">{children}</div>
-        <Footer />
+          <Header />
+          <div className="flex-1">{children}</div>
+          <Footer />
         </ThemeProvider>
         <TanStackDevtools
           config={{
