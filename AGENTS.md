@@ -108,6 +108,11 @@ tanstackIntent:
 - Brand URLs live in `SITE_URLS` (`src/lib/constants.ts`); site/SEO description
   copy lives in `src/routes/__root.tsx` (`SITE_DESCRIPTION`) and the JSON-LD +
   meta in `src/routes/index.tsx`.
+- The canonical web origin is `SITE_URL` (`src/lib/constants.ts`), overridable via
+  `VITE_PUBLIC_SITE_URL`. Canonical, `og:url`, JSON-LD `url`, and
+  `src/routes/sitemap[.]xml.ts` all derive from it — never hardcode a host in
+  those surfaces. `public/robots.txt` is a static file, so its `Sitemap:` line is
+  the one place that must be updated by hand if the origin changes.
 
 ## Maintaining this file
 

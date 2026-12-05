@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://gabeyreglobal.ca/sitemap.xml
+Sitemap: https://gabeyreglobal.com/sitemap.xml

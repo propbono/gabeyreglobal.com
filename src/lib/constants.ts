@@ -67,8 +67,16 @@ export const SERVICES = [
   },
 ] as const;
 
+/**
+ * Canonical public origin for this site — the single source of truth for every
+ * SEO surface (canonical link, og:url, JSON-LD `url`, sitemap `<loc>`, share
+ * links). Override per environment with `VITE_PUBLIC_SITE_URL`.
+ */
+export const SITE_URL =
+  import.meta.env.VITE_PUBLIC_SITE_URL || "https://gabeyreglobal.com";
+
 export const SITE_URLS = {
-  gabeyreGlobal: "https://gabeyreglobal.ca",
+  gabeyreGlobal: SITE_URL,
   gemprint: "https://gemprint.ca",
   gmozer: "https://gmozer.ca",
   archdrill: "https://archdrill.com",
