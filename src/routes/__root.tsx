@@ -5,12 +5,11 @@ import { useEffect } from "react";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import { ThemeProvider } from "../components/theme-provider";
+import { SITE_URL } from "../lib/constants";
 import { initPostHog } from "../lib/posthog";
 
 import appCss from "../styles.css?url";
 
-const SITE_URL =
-  import.meta.env.VITE_PUBLIC_SITE_URL || "https://gabeyreglobal.ca";
 const SITE_TITLE =
   "Gabeyre Global Inc — Software & Print for Canadian Business";
 const SITE_DESCRIPTION =

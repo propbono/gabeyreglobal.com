@@ -1,6 +1,7 @@
 import "@tanstack/react-start";
 import { createFileRoute } from "@tanstack/react-router";
 import { z } from "zod/v4";
+import { SITE_URL } from "@/lib/constants";
 import { resend, FROM_EMAIL, TO_EMAIL } from "@/lib/resend";
 
 function escapeHtml(str: string): string {
@@ -129,11 +130,11 @@ export const Route = createFileRoute("/api/contact")({
                 <blockquote style="border-left: 3px solid #0D9488; padding-left: 16px; margin: 16px 0;">
                   <p>${escapeHtml(data.message).replace(/\n/g, "<br />")}</p>
                 </blockquote>
-                <p>In the meantime, feel free to check out our work at <a href="https://gabeyreglobal.ca/work">gabeyreglobal.ca/work</a>.</p>
+                <p>In the meantime, feel free to check out our work at <a href="${SITE_URL}/work">gabeyreglobal.com/work</a>.</p>
                 <hr />
                 <p style="color: #64748B; font-size: 14px;">
                   Gabeyre Global Inc — Ontario, Canada<br />
-                  <a href="https://gabeyreglobal.ca">gabeyreglobal.ca</a>
+                  <a href="${SITE_URL}">gabeyreglobal.com</a>
                 </p>
               `,
             });

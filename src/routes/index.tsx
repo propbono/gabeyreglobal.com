@@ -6,12 +6,13 @@ import { HeroSection } from "@/components/sections/hero";
 import { PortfolioGrid } from "@/components/sections/portfolio-grid";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { SocialProofBar } from "@/components/sections/social-proof-bar";
+import { SITE_URL } from "@/lib/constants";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Gabeyre Global Inc",
-  url: "https://gabeyreglobal.ca",
+  url: SITE_URL,
   description:
     "Gabeyre Global Inc is a Canadian corporation operating Gemprint (commercial printing) and Archdrill (AI system-design interview coaching), and providing web & app development services.",
   foundingDate: "2017",

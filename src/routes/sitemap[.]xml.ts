@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/start-client-core";
-
-const SITE_URL = "https://gabeyreglobal.ca";
+import { SITE_URL } from "@/lib/constants";
 
 const routes = [
   { path: "/", priority: "1.0", changefreq: "weekly" as const },
