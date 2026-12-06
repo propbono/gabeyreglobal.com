@@ -1,7 +1,7 @@
 export const COMPANY = {
   name: "Gabeyre Global Inc",
   tagline: "Software & Print for Canadian Business",
-  email: "hello@gabeyreglobal.ca",
+  email: "hello@gabeyreglobal.com",
   founded: 2017,
   location: "Ontario, Canada",
   description:
