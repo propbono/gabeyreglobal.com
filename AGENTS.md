@@ -100,7 +100,10 @@ tanstackIntent:
 
 - Work (portfolio) projects live in a single source, `PROJECTS` in
   `src/lib/projects.ts`; both the home-page section (`portfolio-grid.tsx`) and the
-  `/work` route (`src/routes/work/index.tsx`) import it, so edit projects there.
+  `/work` route (`src/routes/work/index.tsx`) render it via the date-sorted
+  `PROJECTS_SORTED`, so edit project entries there. Listing order is newest-first
+  by each project's ISO `date` field — edit `date` to reorder, don't reorder the
+  array.
 - Companies (ventures) are still a hardcoded array duplicated in two files — the
   home-page section component (`src/components/sections/companies-section.tsx`) and
   the full-page route (`src/routes/companies/index.tsx`). There is no central data

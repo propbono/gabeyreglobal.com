@@ -3,7 +3,7 @@ import { ProjectCard } from "@/components/shared/project-card";
 import { SectionHeader } from "@/components/shared/section-header";
 import { SectionWrapper } from "@/components/shared/section-wrapper";
 import { Button } from "@/components/ui/button";
-import { PROJECTS } from "@/lib/projects";
+import { PROJECTS_SORTED } from "@/lib/projects";
 
 export function PortfolioGrid() {
   return (
@@ -14,7 +14,7 @@ export function PortfolioGrid() {
         subtext="Selected projects from our portfolio."
       />
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
-        {PROJECTS.map((project) => (
+        {PROJECTS_SORTED.map((project) => (
           <ProjectCard
             key={project.title}
             title={project.title}
