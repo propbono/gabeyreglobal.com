@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Button } from "@/components/ui/button";
-import { SectionWrapper } from "@/components/shared/section-wrapper";
-import { SectionHeader } from "@/components/shared/section-header";
 import { ProjectCard } from "@/components/shared/project-card";
+import { SectionHeader } from "@/components/shared/section-header";
+import { SectionWrapper } from "@/components/shared/section-wrapper";
+import { Button } from "@/components/ui/button";
 import { PROJECTS_SORTED } from "@/lib/projects";
 
 export const Route = createFileRoute("/work/")({ component: WorkPage });

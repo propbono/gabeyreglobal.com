@@ -1,19 +1,19 @@
-import { describe, it, expect } from "vitest";
-import type { ComponentType } from "react";
-import { render, screen, within } from "@testing-library/react";
 import {
-  RouterContextProvider,
   createMemoryHistory,
-  createRouter,
   createRootRoute,
+  createRouter,
+  RouterContextProvider,
 } from "@tanstack/react-router";
+import { render, screen, within } from "@testing-library/react";
+import type { ComponentType } from "react";
+import { describe, expect, it } from "vitest";
+import { PortfolioGrid } from "@/components/sections/portfolio-grid";
 import {
   PROJECTS,
   PROJECTS_SORTED,
-  sortProjects,
   type Project,
+  sortProjects,
 } from "@/lib/projects";
-import { PortfolioGrid } from "@/components/sections/portfolio-grid";
 import { Route } from "@/routes/work/index";
 
 const WorkPage = Route.options.component as ComponentType;
