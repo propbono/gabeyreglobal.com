@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { SectionWrapper } from "@/components/shared/section-wrapper";
 import { SectionHeader } from "@/components/shared/section-header";
 import { ProjectCard } from "@/components/shared/project-card";
-import { PROJECTS } from "@/lib/projects";
+import { PROJECTS_SORTED } from "@/lib/projects";
 
 export const Route = createFileRoute("/work/")({ component: WorkPage });
 
@@ -16,7 +16,7 @@ function WorkPage() {
           subtext="Selected projects we've built for our clients and our own companies."
         />
         <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-          {PROJECTS.map((p) => (
+          {PROJECTS_SORTED.map((p) => (
             <ProjectCard key={p.title} {...p} />
           ))}
         </div>
